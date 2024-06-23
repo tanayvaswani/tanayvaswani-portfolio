@@ -19,23 +19,23 @@ const rob = Roboto({
 
 const HeroSection = () => {
   return (
-    <div className="w-full flex flex-col items-center justify-center h-full md:max-w-screen-xl md:mx-auto px-6 md:px-0">
+    <div className="w-full flex flex-col items-start justify-center h-full md:max-w-screen-md md:mx-auto px-6 md:px-0">
       <h1
         className={cn(
-          "text-3xl md:text-5xl font-semibold md:max-w-screen-md mb-6 md:mb-12",
+          "md:max-w-screen-lg mb-6 md:mb-12",
           headingFont.className
         )}
       >
         <TextGenerateEffect
           delay={0.1}
           textColor={""}
-          words="Software Engineering Intern at Stealth Startup, San Francisco Bay Area."
+          words="Software Engineering Intern at Stealth Startup"
         />
       </h1>
 
       <motion.p
         className={cn(
-          "text-lg md:text-xl text-zinc-400 md:max-w-screen-md mb-3 md:mb-6",
+          "text-lg md:text-xl text-zinc-400 md:max-w-screen-lg mb-3 md:mb-6",
           rob.className
         )}
         initial={{ opacity: 0 }}
@@ -51,8 +51,9 @@ const HeroSection = () => {
         >
           @iTanayVaswani
         </Link>
-        ) a Software Engineer from India. Passionate about Backend Engineering,
-        Infrastructure, Cloud & Open-Source Softwares.
+        ) a Software Engineer from India.
+        <br />
+        Passionate about Backend Engineering, Core AI & ML stuff.
       </motion.p>
 
       <motion.p
@@ -67,35 +68,6 @@ const HeroSection = () => {
         Currently an undergraduate, pursuing Electronics & Communication
         Engineering majors & Machine Learning minors from Maharaja Agrasen
         Institue of Technology, New Delhi, India.
-      </motion.p>
-
-      <motion.p
-        className={cn(
-          "text-lg md:text-xl md:max-w-screen-md text-zinc-400 mb-2 md:mb-4",
-          rob.className
-        )}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ ease: "easeOut", duration: 2 }}
-      >
-        Building some stuff everyday, learning by doing!
-        <br />
-        As of April 2024, I&apos;m working on an awesome Machine Learning
-        Platform using Next.js, Typescript, TailwindCSS, NextAuth, FastAPI and
-        much more...
-      </motion.p>
-
-      <motion.p
-        className={cn(
-          "text-lg md:text-xl md:max-w-screen-md text-zinc-400",
-          rob.className
-        )}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ ease: "easeOut", duration: 2 }}
-      >
-        Apart from that, I like spending my free time with building CLI tools
-        using GO and some AI SDK stuff.
       </motion.p>
     </div>
   );
