@@ -11,7 +11,7 @@ const Home = () => {
 
       {/* Experience */}
 
-      <ul className="flex flex-col items-center justify-center w-full">
+      <ul className="flex flex-col items-center justify-center w-full gap-6">
         {projectsContent.map((card, idx) => {
           return (
             <ProjectCard

@@ -22,7 +22,7 @@ const dm = DM_Mono({
 
 const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
   return (
-    <div className="md:max-w-screen-md md:mx-auto w-full py-12 px-6 border-b">
+    <div className="md:max-w-screen-md md:mx-auto w-full py-6 px-6 md:px-6 border-b-2">
       <section className="w-full flex flex-col items-start justify-center">
         <div className="flex flex-col items-start justify-center">
           <h3 className="text-xl md:text-2xl font-semibold text-zinc-300 flex items-center justify-between w-full">
@@ -37,6 +37,7 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
               >
                 <GithubIcon className="h-5 w-5" />
               </Link>
+
               {link.youtube && (
                 <Link
                   href={link.youtube}
@@ -45,6 +46,7 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
                   <YoutubeIcon className="h-5 w-5" />
                 </Link>
               )}
+
               {link.live && (
                 <Link
                   href={link.live}
@@ -58,7 +60,7 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
 
           <p
             className={cn(
-              "my-2 text-zinc-400 text-base md:text-lg px-3",
+              "my-2 text-zinc-400 text-base md:text-lg",
               dm.className
             )}
           >
@@ -66,7 +68,7 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
           </p>
         </div>
 
-        <div className="flex flex-wrap items-start justify-start gap-2 text-xs md:text-sm pt-4 px-2">
+        <div className="flex flex-wrap items-start justify-start gap-2 text-xs pt-4">
           {tags.map((tag, index) => (
             <div
               className={cn(
