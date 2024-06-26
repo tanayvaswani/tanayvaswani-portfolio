@@ -1,6 +1,6 @@
 "use client";
 
-import { Roboto } from "next/font/google";
+import { DM_Mono, Roboto } from "next/font/google";
 import localFont from "next/font/local";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -12,8 +12,8 @@ const headingFont = localFont({
   src: "../../public/fonts/font.woff2",
 });
 
-const rob = Roboto({
-  weight: ["100", "300", "400", "500", "700", "900"],
+const dm = DM_Mono({
+  weight: ["300", "400", "500"],
   subsets: ["latin"],
 });
 
@@ -35,14 +35,14 @@ const HeroSection = () => {
 
       <motion.p
         className={cn(
-          "text-lg md:text-xl text-zinc-400 md:max-w-screen-lg mb-3 md:mb-6",
-          rob.className
+          "text-lg md:text-xl text-zinc-300 md:max-w-screen-lg mb-3 md:mb-6",
+          dm.className
         )}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ ease: "easeOut", duration: 2 }}
       >
-        👋🏻 Hey, I&apos;m{" "}
+        Hey, I&apos;m{" "}
         <span className="text-zinc-200 font-medium">Tanay Vaswani</span> (
         <Link
           href={"https://twitter.com/iTanayVaswani"}
@@ -51,15 +51,18 @@ const HeroSection = () => {
         >
           @iTanayVaswani
         </Link>
-        ) a Software Engineer from India.
+        )
         <br />
-        Passionate about Backend Engineering, Core AI & ML stuff.
+        A Software Engineer from India.
+        <br />
+        Passionate about Backend Engineering, Core Artificial Intelligence &
+        Cloud Computing.
       </motion.p>
 
       <motion.p
         className={cn(
-          "text-lg md:text-xl md:max-w-screen-md text-zinc-400 mb-2 md:mb-4",
-          rob.className
+          "text-lg md:text-xl md:max-w-screen-md text-zinc-300 mb-2 md:mb-4",
+          dm.className
         )}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
