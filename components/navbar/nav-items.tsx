@@ -17,6 +17,11 @@ export const navItems = [
     target: "",
   },
   {
+    name: "Contact",
+    hash: "/contact",
+    target: "",
+  },
+  {
     name: <GithubIcon className="h-5 w-5" />,
     hash: "https://github.com/tanayvaswani",
     target: "_blank",
