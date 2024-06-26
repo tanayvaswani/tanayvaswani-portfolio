@@ -1,6 +1,6 @@
 "use client";
 
-import { DM_Mono, Roboto } from "next/font/google";
+import { DM_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import Link from "next/link";
 import { motion } from "framer-motion";
