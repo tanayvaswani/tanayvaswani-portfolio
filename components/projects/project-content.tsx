@@ -94,7 +94,7 @@ export const projectsContent: projectData[] = [
   {
     title: "Frello",
     description:
-      "Crafted Task Manager Application that delivers a dynamic platform for streamlined task management. Combining the power of organisation team-up, it presents users with an elegant and intuitive interface, facilitating effortless task handling.",
+      "Crafted Task Manager Application that delivers a dynamic platform for streamlined task management.",
     tags: [
       "Typescript",
       "Node.js",
