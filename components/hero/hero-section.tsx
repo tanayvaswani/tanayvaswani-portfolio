@@ -20,12 +20,7 @@ const dm = DM_Mono({
 const HeroSection = () => {
   return (
     <div className="w-full flex flex-col items-start justify-center h-full md:max-w-screen-md md:mx-auto px-6 md:px-0">
-      <h1
-        className={cn(
-          "md:max-w-screen-lg mb-6 md:mb-12",
-          headingFont.className
-        )}
-      >
+      <h1 className={cn("md:max-w-screen-lg mb-6", headingFont.className)}>
         <TextGenerateEffect
           delay={0.1}
           textColor={""}
@@ -35,7 +30,7 @@ const HeroSection = () => {
 
       <motion.p
         className={cn(
-          "text-lg md:text-xl text-zinc-300 md:max-w-screen-lg mb-3 md:mb-6",
+          "md:text-lg text-zinc-300 md:max-w-screen-lg mb-2",
           dm.className
         )}
         initial={{ opacity: 0 }}
@@ -61,7 +56,7 @@ const HeroSection = () => {
 
       <motion.p
         className={cn(
-          "text-lg md:text-xl md:max-w-screen-md text-zinc-300 mb-2 md:mb-4",
+          "md:text-lg md:max-w-screen-md text-zinc-300 mb-2",
           dm.className
         )}
         initial={{ opacity: 0 }}
