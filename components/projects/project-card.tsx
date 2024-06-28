@@ -22,12 +22,12 @@ const dm = DM_Mono({
 
 const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
   return (
-    <div className="md:max-w-screen-md md:mx-auto w-full py-6 px-6 md:px-6">
+    <div className="w-full py-6 px-5 border rounded-lg">
       <section className="w-full flex flex-col items-start justify-center">
         <div className="flex flex-col items-start justify-center">
-          <h3 className="text-xl md:text-2xl font-semibold text-zinc-300 flex items-center justify-between w-full">
+          <h3 className="md:text-lg font-semibold text-zinc-300 flex items-center justify-between w-full">
             <div className={cn("flex items-center", dm.className)}>
-              <GanttChartIcon className="mr-2" /> {title}
+              {title}
             </div>
 
             <div className="flex items-center gap-4 ml-4">
@@ -60,7 +60,7 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
 
           <p
             className={cn(
-              "my-2 text-zinc-400 text-base md:text-lg",
+              "my-2 text-zinc-400 text-sm md:text-base",
               dm.className
             )}
           >
@@ -72,7 +72,7 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
           {tags.map((tag, index) => (
             <div
               className={cn(
-                "text-blue-300 shadow-sm shadow-blue-600/15 px-2 md:px-4 py-1 rounded-full border",
+                "text-blue-300 shadow-sm shadow-blue-600/15 px-2 py-1 rounded-full border",
                 dm.className
               )}
               key={index}

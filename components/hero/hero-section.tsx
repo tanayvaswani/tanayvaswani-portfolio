@@ -19,7 +19,7 @@ const dm = DM_Mono({
 
 const HeroSection = () => {
   return (
-    <div className="w-full flex flex-col items-start justify-center h-full md:max-w-screen-md md:mx-auto px-6 md:px-0">
+    <div className="w-full flex flex-col items-start justify-center h-full px-3">
       <h1 className={cn("md:max-w-screen-lg mb-6", headingFont.className)}>
         <TextGenerateEffect
           delay={0.1}
@@ -50,8 +50,7 @@ const HeroSection = () => {
         <br />
         A Software Engineer from India.
         <br />
-        Passionate about Backend Engineering, Core Artificial Intelligence &
-        Cloud Computing.
+        Passionate about Backend Engineering, Core AI/ML & Cloud Computing.
       </motion.p>
 
       <motion.p
