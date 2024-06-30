@@ -11,7 +11,7 @@ const Home = () => {
 
       {/* Experience */}
 
-      <ul className="grid grid-cols-1 md:grid-cols-3 w-full gap-6 my-6">
+      <ul className="grid grid-cols-1 md:grid-cols-3 w-full gap-2 my-6">
         {projectsContent.map((card, idx) => {
           return (
             <ProjectCard

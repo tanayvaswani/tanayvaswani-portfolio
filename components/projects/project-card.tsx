@@ -61,11 +61,11 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
           </p>
         </div>
 
-        <div className="flex flex-wrap items-start justify-start gap-2 text-xs pt-4">
-          {tags.map((tag, index) => (
+        <div className="flex flex-wrap items-start justify-start gap-1 text-xs pt-2">
+          {tags?.map((tag, index) => (
             <div
               className={cn(
-                "text-blue-300 shadow-sm shadow-blue-600/15 px-2 py-1 rounded-full border",
+                "bg-blue-400/80 text-black shadow-sm shadow-blue-600/15 px-2 py-1 rounded-md",
                 dm.className
               )}
               key={index}
