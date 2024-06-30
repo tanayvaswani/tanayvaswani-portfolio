@@ -2,17 +2,11 @@
 
 import { DM_Mono } from "next/font/google";
 import Image from "next/image";
-import localFont from "next/font/local";
 import Link from "next/link";
 import { motion } from "framer-motion";
 
 import { cn } from "@/lib/utils";
-import { TextGenerateEffect } from "../ui/text-generate-effect";
 import tanay from "@/public/tanay.jpeg";
-
-const headingFont = localFont({
-  src: "../../public/fonts/font.woff2",
-});
 
 const dm = DM_Mono({
   weight: ["300", "400", "500"],
