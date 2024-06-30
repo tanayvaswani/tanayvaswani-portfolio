@@ -1,12 +1,7 @@
 "use client";
 
 import React from "react";
-import {
-  ExternalLink,
-  GanttChartIcon,
-  GithubIcon,
-  YoutubeIcon,
-} from "lucide-react";
+import { ExternalLink, GithubIcon, YoutubeIcon } from "lucide-react";
 import { DM_Mono } from "next/font/google";
 import Link from "next/link";
 
@@ -22,13 +17,11 @@ const dm = DM_Mono({
 
 const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
   return (
-    <div className="w-full py-6 px-5 border rounded-lg tracking-tight">
+    <div className="w-full py-3 px-4 border rounded-lg tracking-tight">
       <section className="w-full flex flex-col items-start justify-center">
         <div className="flex flex-col items-start justify-center">
-          <h3 className="md:text-lg font-semibold text-zinc-300 flex items-center justify-between w-full">
-            <div className={cn("flex items-center", dm.className)}>
-              {title}
-            </div>
+          <h3 className="font-semibold text-zinc-300 flex items-center justify-between w-full">
+            <div className={cn("flex items-center text-lg")}>{title}</div>
 
             <div className="flex items-center gap-4 ml-4">
               <Link
@@ -60,7 +53,7 @@ const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
 
           <p
             className={cn(
-              "my-2 text-zinc-400 text-sm md:text-base",
+              "my-2 text-zinc-400 text-sm md:text-base text-justify",
               dm.className
             )}
           >
