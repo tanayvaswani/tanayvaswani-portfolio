@@ -22,7 +22,7 @@ const dm = DM_Mono({
 
 const ProjectCard = ({ title, description, tags, link }: ProjectCardProps) => {
   return (
-    <div className="w-full py-6 px-5 border rounded-lg">
+    <div className="w-full py-6 px-5 border rounded-lg tracking-tight">
       <section className="w-full flex flex-col items-start justify-center">
         <div className="flex flex-col items-start justify-center">
           <h3 className="md:text-lg font-semibold text-zinc-300 flex items-center justify-between w-full">
