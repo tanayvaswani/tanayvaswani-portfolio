@@ -22,8 +22,9 @@ export default function RootLayout({
       <body className={cn(um.className)}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="system"
+          defaultTheme="light"
           enableSystem
+          forcedTheme="light"
           disableTransitionOnChange
         >
           {children}
