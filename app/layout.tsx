@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/providers/theme-provider";
+import Background from "@/components/background";
 
 const um = Ubuntu_Mono({ weight: ["400", "700"], subsets: ["latin"] });
 
@@ -27,7 +28,8 @@ export default function RootLayout({
           forcedTheme="light"
           disableTransitionOnChange
         >
-          {children}
+          <Background isDark={false} />
+          <div>{children}</div>
         </ThemeProvider>
       </body>
     </html>
