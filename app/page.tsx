@@ -1,4 +1,5 @@
 import AboutMeSection from "@/components/about-me";
+import ExperienceSection from "@/components/experience";
 import IntroSection from "@/components/intro";
 
 const HomePage = () => {
@@ -8,7 +9,7 @@ const HomePage = () => {
 
       <AboutMeSection />
 
-      {/* <ExperienceSection /> */}
+      <ExperienceSection />
 
       {/* <ProjectsSection /> */}
 
