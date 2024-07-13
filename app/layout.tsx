@@ -1,5 +1,5 @@
-import { Ubuntu_Mono } from "next/font/google";
 import type { Metadata } from "next";
+import { Ubuntu_Mono } from "next/font/google";
 
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -29,7 +29,11 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <Background isDark={false} />
-          <div>{children}</div>
+          {/* <Navbar /> */}
+          <div className="pt-36 pb-12 px-6 md:max-w-screen-xl md:mx-auto">
+            {children}
+          </div>
+          {/* <Footer /> */}
         </ThemeProvider>
       </body>
     </html>
