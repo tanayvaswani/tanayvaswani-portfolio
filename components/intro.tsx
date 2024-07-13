@@ -1,6 +1,7 @@
-import { cn } from "@/lib/utils";
 import { GithubIcon, LinkedinIcon, MailIcon, TwitterIcon } from "lucide-react";
 import Link from "next/link";
+
+import { cn } from "@/lib/utils";
 
 const socials = [
   {
@@ -39,7 +40,7 @@ const socials = [
 
 const IntroSection = () => {
   return (
-    <div className="flex flex-col md:flex-row items-center justify-between w-full gap-6">
+    <div className="flex flex-col md:flex-row items-start justify-between w-full gap-6">
       <div className="flex flex-col gap-2 items-start">
         <h1 className="text-3xl font-semibold">Tanay Vaswani</h1>
         <p className="text-neutral-700">

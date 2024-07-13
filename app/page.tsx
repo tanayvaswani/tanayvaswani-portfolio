@@ -1,11 +1,12 @@
-import IntroSection from "@/components/intro-section";
+import AboutMeSection from "@/components/about-me";
+import IntroSection from "@/components/intro";
 
 const HomePage = () => {
   return (
-    <div className="flex flex-col gap-6 items-start justify-start">
+    <div className="flex flex-col gap-12 items-start justify-start">
       <IntroSection />
 
-      {/* <AboutMeSection /> */}
+      <AboutMeSection />
 
       {/* <ExperienceSection /> */}
 

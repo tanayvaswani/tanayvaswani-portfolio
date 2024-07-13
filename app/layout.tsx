@@ -31,7 +31,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <Background isDark={false} />
-          <div className="pt-16 pb-8 px-6 md:max-w-screen-lg md:mx-auto">
+          <div className="pt-16 pb-8 px-6 md:max-w-screen-md md:mx-auto">
             {children}
           </div>
           {/* <Footer /> */}
