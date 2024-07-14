@@ -1,6 +1,4 @@
 import { MoveRightIcon } from "lucide-react";
-
-import { Badge } from "./ui/badge";
 import Link from "next/link";
 
 const projects = [
@@ -60,9 +58,9 @@ const ProjectsSection = () => {
           >
             <div className="border-b px-3 py-1.5 bg-neutral-800 rounded-t-lg">
               <div className="flex items-center gap-2">
-                <div className="font-semibold uppercase text-neutral-100">
+                <h3 className="font-semibold uppercase text-neutral-100">
                   {project.title}
-                </div>
+                </h3>
 
                 {project.exclusive && (
                   <div
