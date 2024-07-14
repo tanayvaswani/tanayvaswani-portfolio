@@ -1,10 +1,18 @@
 const experiences = [
   {
-    title: "Software Engineering Intern",
-    company: "TurboML, Inc.",
-    duration: "Nov 2023 - Present",
+    title: "DevOps Mentor | Core Team Member",
+    company: "Google Developer Students Club, MAIT, New Delhi",
+    duration: "Aug 2023 - Jun 2024",
     description: [
-      "Working on a Machine Learning platform Revinvented for Real-time.",
+      "Conducted various offline and online sessions on stuff like Linux, Networking, Version Control, CI/CD, Cloud Computing, Containerization, etc.",
+    ],
+  },
+  {
+    title: "DevOps Mentor | Core Team Member",
+    company: "Google Developer Students Club, MAIT, New Delhi",
+    duration: "Aug 2023 - Jun 2024",
+    description: [
+      "Conducted various offline and online sessions on stuff like Linux, Networking, Version Control, CI/CD, Cloud Computing, Containerization, etc.",
     ],
   },
   {

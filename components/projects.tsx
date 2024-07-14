@@ -1,6 +1,7 @@
 import { MoveRightIcon } from "lucide-react";
 
 import { Badge } from "./ui/badge";
+import Link from "next/link";
 
 const projects = [
   {
@@ -75,26 +76,39 @@ const ProjectsSection = () => {
             <div className="flex flex-col items-start justify-start h-full gap-2 px-3 py-2">
               <p>{project.description}</p>
 
-              <div className="flex flex-wrap gap-1">
+              <div className="flex flex-wrap gap-1 pt-5">
                 {project.tech.split(",").map((skill, skillIndex) => (
-                  <Badge
-                    className="bg-neutral-900 text-neutral-200"
+                  <div
+                    className="text-xs px-1.5 py-0.5 shadow-sm border border-neutral-950 rounded-full bg-neutral-900 text-neutral-200"
                     key={skillIndex}
-                    variant="secondary"
                   >
                     {skill}
-                  </Badge>
+                  </div>
                 ))}
               </div>
             </div>
 
-            <div className="border-t px-3 py-1.5">
+            <div className="border-t px-3 py-1">
               <div className="w-full flex items-center justify-between">
-                <p className="text-sm">Know more</p>
+                <p className="text-sm flex items-center">
+                  See more <MoveRightIcon className="ml-2 h-5 w-5" />
+                </p>
 
-                <span>
-                  <MoveRightIcon className="h-5 w-5" />
-                </span>
+                <div className="flex items-center gap-2">
+                  <Link
+                    href={"#"}
+                    className="text-sm font-semibold text-blue-500 hover:text-blue-700"
+                  >
+                    GitHub
+                  </Link>
+
+                  <Link
+                    href={"#"}
+                    className="text-sm font-semibold text-blue-500 hover:text-blue-700"
+                  >
+                    Live
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
